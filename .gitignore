@@ -1,0 +1,27 @@
+
+# Secrets and environment files
+.env
+.env.*
+!.env.example
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*.sqlite3
+
+# React and Node
+node_modules/
+dist/
+build/
+
+# Editor and operating system
+.vscode/
+.DS_Store
+Thumbs.db
+vscode/
+
+# Old backup files
+backend/finance/views_backup.py
+backend/finance/views_before_mpesa_rework.py
